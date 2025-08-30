@@ -9,7 +9,7 @@ PyAudio==0.2.14
 pycparser==2.22
 pygame==2.6.1
 PyYAML==6.0.2
-requests==2.32.3
+requests==2.32.4
 silero-vad==5.1.2
 soundfile==0.13.0
 sympy==1.13.1
