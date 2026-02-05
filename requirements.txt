@@ -4,7 +4,7 @@ numpy==2.2.1
 omegaconf==2.3.0
 onnxruntime==1.20.1
 packaging==24.2
-protobuf==5.29.3
+protobuf==5.29.6
 PyAudio==0.2.14
 pycparser==2.22
 pygame==2.6.1
